@@ -1,0 +1,471 @@
+{
+  "created_utc_date": "2026-12-05",
+  "sources": {
+    "w013": {
+      "mesh": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/mesh/20240304141531-on-20231117161658-7.91um.tifxyz",
+      "array": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr/0",
+      "voxel_um": 7.91,
+      "mesh_sha256": {
+        "meta.json": "b61d026c76d644d5a90d75fd4c87f0e929c13baf0b8675a7b0dd49616c20fca4",
+        "x.tif": "eb67d23084ce168abcefeee8db84cea0b34bb09168aabf9a19df5e814afbfe62",
+        "y.tif": "c3b51afed8e06934b83075108b8d9e6db5357636c1e1846a21312353b83b7cd2",
+        "z.tif": "6014104c90eb496bf1194f7f2509f33f9dc89381cff757d3cc6318a627d80dd4"
+      },
+      "array_sha256": {
+        ".zarray": "9efa2dda8654017371e2b04b3a765f39b990fa8f3e34f6d5ef1ba0c669531f1b",
+        "60/14/5": "5ef098692404dfa0e1ef2ec7928cc342de6b8d2bf254642d16b8c3b65d7f69d1",
+        "60/14/6": "3b4a4cd84dc49477f301b24b1b183bcf637b3f711cf2b2714d5fa92095a3c439",
+        "60/15/5": "e6499471aa8e702d5b0bedd00e280b79aaa8e6ce45a61f27b438504a43db6acd",
+        "60/15/6": "d9cdb21c9028cbcda83f475797d90fdfa71e06b8a778af3773be138789aa01bd",
+        "61/14/5": "54500b2373bebd5497c69739f5c5eef0df49dcfc2f1163b218b1a7f1e648a8a8",
+        "61/14/6": "34dcbd345393216ecb62c90053733040d714f4a713d05be6a4a4ce5daee976d0",
+        "61/15/5": "c5d83b6ac7de48587b9dc60816627c69e19dda9a2cb0bb937ebf243b87f9a0eb",
+        "61/15/6": "5eadbf4041eb1399b43f22eec6dbfa699ab1be5afecfdc8ee2188dc50fb2ba91"
+      }
+    },
+    "w035": {
+      "mesh": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz",
+      "array": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0",
+      "voxel_um": 9.362,
+      "mesh_sha256": {
+        "meta.json": "093a45d902f6361c4d3d8a01ef5f29c92c37d0efbc64f97a8b2dcd1672ce4347",
+        "x.tif": "243f09dd87a8cd9dbf2754739c74ffdaab459082ec5c221cefa7bef5dfc3746f",
+        "y.tif": "636680e1f8374143e7133a9ffbbd536a287480e7143147965ec467d3acbd5afb",
+        "z.tif": "64ab6a254f43e9d05631e467beab02199f9162beaa3a7c1408a84dd13d41c841"
+      },
+      "array_sha256": {
+        ".zarray": "562679cffc09a94b7342a38c37e49f433a4dfa6e3c93b7599dbeaec791186a35",
+        "42/30/31": "66188cd5c5bdc4fccb65254dd3282bdf3d7d9f88e30ac9a768a415bad091c08a",
+        "42/30/32": "5402b30d200b255ff2d00d5adf4369c638f963a293e033286634f40f89e290fe"
+      }
+    },
+    "pherc0800": {
+      "mesh": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/segments/20251028213516-auto_grown_20251028213516907/mesh/20251028213516-on-20250521135224-8.64um.tifxyz",
+      "array": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0",
+      "voxel_um": 8.64,
+      "mesh_sha256": {
+        "meta.json": "fd8b3e2e2cd4241a58044af00bd802734159e4188d5613b8e5339483d7c63e61",
+        "x.tif": "519354f8910fd6f73d1a4d15060ca51de2bdc8f47cd2f8d9ef012fa99e83c579",
+        "y.tif": "10a6b03d8bf501a317f98442ff338b6300e7434d2be6cb2f8bd442f078e8b458",
+        "z.tif": "0a18c65f2beb0b010cf1ef647c09b62b9d302e3a6bcaac492c54e597b3ed4fbe"
+      },
+      "array_sha256": {
+        ".zarray": "0dc78ab465bc614b960cfb86b235e6405ed8e54efc450eb7d1e7d213f5409d18",
+        "93/48/26": "03d6f32b6b7f67d9b14693af1344d7bc91b461734c8e9109774dfc61fb0adb3a",
+        "93/48/27": "a65b560845e6b5c965c206b80d75eb62bbb1805c24d43452e7ac56682b034995",
+        "93/49/26": "e1b76914d28dd93b535b31d2354327a5bb6b7fefe896126c32de0bb077a245b3",
+        "93/49/27": "6badce491beeb93c1155bbec3b764df1fecea4efb9d3a2f7efbd5750dfe7d5ef",
+        "94/48/26": "210f1f0c101db009af117bcb12a0ed63689e819425acb5a6f8b1428170d89a6f",
+        "94/48/27": "cceec9a6a7a958765ff271d7fe713b7972b3fb4c5c8cbdc3cf14a566afb53120",
+        "94/49/26": "2c8743941e5d73454893218bdff8acba5510bc97759532012561247fb64d0b1a",
+        "94/49/27": "8e38dfa2994b61bb114326013bb2f658b5c8c9006b4765ae17fb7b382165f708"
+      },
+      "selection": {
+        "xywh": [
+          1078,
+          1038,
+          64,
+          64
+        ],
+        "radius": 54,
+        "candidate_centres": 4570,
+        "selected_cell_row_col": [
+          53,
+          55
+        ],
+        "depths_tested_both_signs": [
+          3,
+          6,
+          12,
+          24,
+          36,
+          54
+        ],
+        "contested_depths_at_selected_cell": []
+      }
+    }
+  },
+  "cases": [
+    {
+      "source": "w013",
+      "filename": "w013-a.npz",
+      "xywh": [
+        3692,
+        4060,
+        96,
+        80
+      ],
+      "radius": 54,
+      "sha256": "5414eb47a8ccbcae03d6125099adacce23ffb195ecad605079253d895f79ab8e",
+      "profiles": {
+        "54": {
+          "sample_count": 837120,
+          "partially_filtered": 13070,
+          "fully_filtered": 273208,
+          "sample_values_changed_partially": 13059,
+          "comparable_max_pixels": 7680,
+          "max_pixels_decrease_by_10": 3859,
+          "median_max_difference": 10.279251098632812,
+          "largest_max_decrease": 129.69918823242188,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 21,
+          "central_samples": 7680,
+          "central_samples_unchanged": 7680,
+          "raw_finite_five_sample_windows": 806400,
+          "common_finite_five_sample_windows": 533188,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 29851,
+              "raw_peak_centres_with_zero_support": 8491,
+              "common_windows_before_peaks": 20820,
+              "common_windows_after_peaks": 20772
+            },
+            "20": {
+              "raw_peak_centres": 19246,
+              "raw_peak_centres_with_zero_support": 5846,
+              "common_windows_before_peaks": 13025,
+              "common_windows_after_peaks": 12997
+            }
+          }
+        },
+        "8": {
+          "sample_count": 130560,
+          "partially_filtered": 1169,
+          "fully_filtered": 318,
+          "sample_values_changed_partially": 1169,
+          "comparable_max_pixels": 7680,
+          "max_pixels_decrease_by_10": 124,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 52.395835876464844,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 17,
+          "central_samples": 7680,
+          "central_samples_unchanged": 7680,
+          "raw_finite_five_sample_windows": 99840,
+          "common_finite_five_sample_windows": 99522,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 8796,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 8752,
+              "common_windows_after_peaks": 8753
+            },
+            "20": {
+              "raw_peak_centres": 6520,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 6481,
+              "common_windows_after_peaks": 6478
+            }
+          }
+        }
+      },
+      "check_ome_zarr": true
+    },
+    {
+      "source": "w013",
+      "filename": "w013-b.npz",
+      "xywh": [
+        8372,
+        4060,
+        96,
+        80
+      ],
+      "radius": 54,
+      "sha256": "55e75c8e99f25e0f6d897e8adca19423e21bc3c846c2a60863304f4d75b35c65",
+      "profiles": {
+        "54": {
+          "sample_count": 837120,
+          "partially_filtered": 24397,
+          "fully_filtered": 467023,
+          "sample_values_changed_partially": 24392,
+          "comparable_max_pixels": 7680,
+          "max_pixels_decrease_by_10": 1504,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 121.5841064453125,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 3,
+          "central_samples": 7680,
+          "central_samples_unchanged": 7680,
+          "raw_finite_five_sample_windows": 806400,
+          "common_finite_five_sample_windows": 339373,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 23804,
+              "raw_peak_centres_with_zero_support": 11718,
+              "common_windows_before_peaks": 11615,
+              "common_windows_after_peaks": 11566
+            },
+            "20": {
+              "raw_peak_centres": 15214,
+              "raw_peak_centres_with_zero_support": 6406,
+              "common_windows_before_peaks": 8573,
+              "common_windows_after_peaks": 8559
+            }
+          }
+        },
+        "8": {
+          "sample_count": 130560,
+          "partially_filtered": 360,
+          "fully_filtered": 7,
+          "sample_values_changed_partially": 360,
+          "comparable_max_pixels": 7680,
+          "max_pixels_decrease_by_10": 1,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 15.443367004394531,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 5,
+          "central_samples": 7680,
+          "central_samples_unchanged": 7680,
+          "raw_finite_five_sample_windows": 99840,
+          "common_finite_five_sample_windows": 99833,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 8338,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 8337,
+              "common_windows_after_peaks": 8336
+            },
+            "20": {
+              "raw_peak_centres": 6948,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 6947,
+              "common_windows_after_peaks": 6947
+            }
+          }
+        }
+      },
+      "check_ome_zarr": false
+    },
+    {
+      "source": "w035",
+      "filename": "w035-control.npz",
+      "xywh": [
+        2571,
+        2852,
+        64,
+        64
+      ],
+      "radius": 8,
+      "sha256": "5991866606284b2194908dfc4639fcbfd8eae7e27de4aeaa6ad72cb6fd201abe",
+      "profiles": {
+        "8": {
+          "sample_count": 69632,
+          "partially_filtered": 0,
+          "fully_filtered": 0,
+          "sample_values_changed_partially": 0,
+          "comparable_max_pixels": 4096,
+          "max_pixels_decrease_by_10": 0,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 0.0,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 0,
+          "central_samples": 4096,
+          "central_samples_unchanged": 4096,
+          "raw_finite_five_sample_windows": 53248,
+          "common_finite_five_sample_windows": 53248,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 5481,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 5481,
+              "common_windows_after_peaks": 5481
+            },
+            "20": {
+              "raw_peak_centres": 5095,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 5095,
+              "common_windows_after_peaks": 5095
+            }
+          }
+        }
+      },
+      "check_ome_zarr": false
+    },
+    {
+      "source": "pherc0800",
+      "filename": "pherc0800-control.npz",
+      "xywh": [
+        1078,
+        1038,
+        64,
+        64
+      ],
+      "radius": 54,
+      "sha256": "621645a44846f69597de09952274b884586d92f1ac3d479a5d98c22ed1b37a90",
+      "profiles": {
+        "54": {
+          "sample_count": 446464,
+          "partially_filtered": 0,
+          "fully_filtered": 0,
+          "sample_values_changed_partially": 0,
+          "comparable_max_pixels": 4096,
+          "max_pixels_decrease_by_10": 0,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 0.0,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 0,
+          "central_samples": 4096,
+          "central_samples_unchanged": 4096,
+          "raw_finite_five_sample_windows": 430080,
+          "common_finite_five_sample_windows": 430080,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 28813,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 28813,
+              "common_windows_after_peaks": 28813
+            },
+            "20": {
+              "raw_peak_centres": 10005,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 10005,
+              "common_windows_after_peaks": 10005
+            }
+          }
+        },
+        "8": {
+          "sample_count": 69632,
+          "partially_filtered": 0,
+          "fully_filtered": 0,
+          "sample_values_changed_partially": 0,
+          "comparable_max_pixels": 4096,
+          "max_pixels_decrease_by_10": 0,
+          "median_max_difference": 0.0,
+          "largest_max_decrease": 0.0,
+          "raw_only_max_pixels": 0,
+          "max_pixels_increase_by_10": 0,
+          "central_samples": 4096,
+          "central_samples_unchanged": 4096,
+          "raw_finite_five_sample_windows": 53248,
+          "common_finite_five_sample_windows": 53248,
+          "peak_drop_levels": {
+            "10": {
+              "raw_peak_centres": 4090,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 4090,
+              "common_windows_after_peaks": 4090
+            },
+            "20": {
+              "raw_peak_centres": 1350,
+              "raw_peak_centres_with_zero_support": 0,
+              "common_windows_before_peaks": 1350,
+              "common_windows_after_peaks": 1350
+            }
+          }
+        }
+      },
+      "check_ome_zarr": false
+    }
+  ],
+  "checks": {
+    "native_vc3d": {
+      "release": "https://github.com/ScrollPrize/villa/releases/tag/vc3d-archive-latest-470162727",
+      "commit": "f761247",
+      "comparison": "Independent bilinear reference. Surface grid columns j + 0.5, rows i + 0.5.",
+      "crop_xywh": [
+        185,
+        203,
+        5,
+        5
+      ],
+      "native_matching_pixels": 25,
+      "expected": [
+        [
+          107,
+          95,
+          55,
+          92,
+          73
+        ],
+        [
+          45,
+          44,
+          87,
+          113,
+          44
+        ],
+        [
+          94,
+          58,
+          53,
+          98,
+          31
+        ],
+        [
+          116,
+          105,
+          38,
+          27,
+          38
+        ],
+        [
+          42,
+          35,
+          44,
+          115,
+          118
+        ]
+      ],
+      "fixture_sha256": "31c1d0f7b2659403b3784c247171ea9a4a43eb7a0985fe2d999400c0a6c6b1c2"
+    },
+    "oracle": {
+      "seed": 20261205,
+      "rays_per_case": 64,
+      "atol": 2e-05,
+      "checked": {
+        "w013-a.npz": 6976,
+        "w013-b.npz": 6976,
+        "w035-control.npz": 1088,
+        "pherc0800-control.npz": 6976
+      },
+      "total_samples": 22016,
+      "total_rays": 256
+    },
+    "ome_zarr_round_trip": {
+      "intensity_elements": 837120,
+      "support_elements": 837120,
+      "differences": 0
+    },
+    "clean_package_replay": {
+      "cases": 4,
+      "unit_tests_passed": 6,
+      "source_mode": "offline cache verified against public input SHA-256 hashes"
+    },
+    "performance": {
+      "machine": "AMD Ryzen 5 5500, Windows, Python 3.11.9, 4 Numba threads",
+      "method": "One warmed run per crop and version. Local CT cache. Excludes array metadata initialization, JIT compilation and output writes.",
+      "previous_version": "Tile-wide centroid shortlist and per-tap triangle scans from the original prototype.",
+      "revised_version": "Triangle bounding-box hierarchy with same-ray tap reuse.",
+      "measurements": [
+        {
+          "engine": "revised",
+          "crop": "A",
+          "setup_seconds": 5.622,
+          "render_seconds": 1.994,
+          "end_to_end_seconds": 7.615
+        },
+        {
+          "engine": "revised",
+          "crop": "B",
+          "setup_seconds": 4.194,
+          "render_seconds": 2.548,
+          "end_to_end_seconds": 6.742
+        },
+        {
+          "engine": "previous",
+          "crop": "A",
+          "setup_seconds": 1.236,
+          "render_seconds": 82.613,
+          "end_to_end_seconds": 83.849
+        },
+        {
+          "engine": "previous",
+          "crop": "B",
+          "setup_seconds": 1.768,
+          "render_seconds": 104.102,
+          "end_to_end_seconds": 105.871
+        }
+      ]
+    }
+  }
+}
