@@ -1,59 +1,58 @@
-# Surface ownership for scroll CT renders
+# Sheet-aware projection of 3D ink predictions
 
-Flattening a traced scroll surface makes it possible to sample CT intensity above and below the papyrus. Where the sheet winds close to itself, a depth stack can pick up the adjacent turn. A maximum-intensity projection can then display that turn's brighter signal on the target surface. This renderer checks each interpolation voxel against the traced mesh before blending it into the image.
+A narrow render can miss ink when the traced sheet drifts above or below the centre plane. A wide render can bring in marks from a neighbouring turn. This tool estimates the local writing depth from the existing 3D ink predictions, using the mesh to downweight competing turns. It produces a flattened image and a map of the depth used to score each pixel.
 
-![Before and after from two PHerc.1667 crops](CT-comparison.png)
+On six assessment segments of **PHerc. Paris 4**, mean average precision rose from **0.734 to 0.827** against a five-plane maximum projection, with gains on all six segments. The tuned fixed-band comparison also scored **0.827**. In the 30 crops selected for overlap, adding mesh support to the same adaptive projection improved average precision from **0.699 to 0.753**, with gains on all six segments. All arms projected the same released 3D field and were scored against the same annotations.
 
-## Evidence from three scrolls
+![Segment results and paired examples](ink-comparison.png)
 
-The paired arms use the same mesh, ray positions, offsets, CT voxels and interpolation weights. Only voxel eligibility changes. A radius of 54 source voxels gives 109 layers. The renderer preserves the central plane in all four crops.
+![A larger before-and-after image of Paris 4 w07](ink-strokes-w07.png)
 
-| Scroll and crop | Depth radius | CT samples | Partly filtered | Fully filtered | Projection pixels down ≥10 / up ≥10 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| PHerc.1667 w013 A | 54 | 837,120 | 13,070 | 273,208 | 3,859 / 21 |
-| PHerc.1667 w013 B | 54 | 837,120 | 24,397 | 467,023 | 1,504 / 3 |
-| PHerc.0139 w035 control | 8 | 69,632 | 0 | 0 | 0 / 0 |
-| PHerc.0800 geometry-selected control | 54 | 446,464 | 0 | 0 | 0 / 0 |
+## The measured result
 
-The largest drop in a projected pixel was **129.70 intensity levels** on the original 8-bit CT scale. All four crops retained a usable projected value at every pixel. The largest changes occurred in the wide-aperture stress test. At ±8 voxels, 124 pixels in crop A and 1 in crop B decreased by at least 10 levels. Renormalization can also raise the intensity when dropping a dark voxel. The results include increases, missing depth samples, and unchanged pixels.
+The assessment uses **53 crops and 422,043 supervised pixels** on w02, w03, w05, w06, w07 and w09. The tuning crops were on w00 and w01. None of the 3D sample boxes in different assessment segments intersected, and none intersected a tuning box. The averages below give each assessment segment equal weight.
 
-The 109-layer unfiltered PHerc.1667 stacks had 53,655 depth peaks at the 10-level threshold. Of those centres, 20,209 had zero support under the ownership rule. Across the 872,561 five-sample windows that remained finite in both arms, the peak count went from 32,435 to 32,338. These quantities distinguish loss of depth support from changes within common support. A peak here is a depth sample greater than its previous sample and at least as high as its following sample, with both samples two steps away at least 10 levels lower. The manifest records the 10- and 20-level thresholds.
+| Projection on the same 3D field | Average precision ↑ | False-positive rate at 80% recall ↓ |
+| --- | ---: | ---: |
+| Five-plane max (±9.6 µm) | 0.734 | 47.9% |
+| Centred 25-plane max (±57.6 µm) | 0.825 | 23.1% |
+| Tuned fixed band (25 planes, centre shifted −14.4 µm) | 0.827 | 22.1% |
+| Wide max (±129.6 µm) | 0.790 | 28.5% |
+| Wide max with hard ownership | 0.804 | 31.5% |
+| Adaptive without mesh support | 0.799 | 25.2% |
+| **Adaptive with mesh support** | **0.827** | **24.6%** |
 
-The two PHerc.1667 stress crops surround the overlap locations reported by koreanjys in Villa issue #1150. The renderer puts the proposed ownership idea into the CT interpolation step and emits a usable stack and support map. For PHerc.0800, the earliest timestamped public mesh on the reference volume was selected. The crop selector ranked 4,570 fully mapped centres using **mesh geometry alone**, before loading CT intensities. The selected crop was preserved element for element, as was the PHerc.0139 control. [Issue #1150 and original diagnostic](https://github.com/ScrollPrize/villa/issues/1150)
+Average precision measures how well each image ranks labelled ink above labelled background. The second column of metrics compares the proportion of labelled background called ink at the same 80% ink recovery, using interpolation for ties. It describes the score distributions rather than a deployed threshold. The adaptive method reduced false positives versus the five-plane and widest bands. The tuned fixed band retained an advantage on the false-positive metric across all crops. In the overlap crops, the false-positive rates were 33.2% for the tuned fixed band, 34.0% for adaptive without mesh support and 32.8% for adaptive with mesh support.
 
-These measurements establish the effect of applying mesh ownership to the depth stack and its max projection. Impact on ink-model accuracy and human legibility remains unmeasured. If the mesh omits a turn or traces it incorrectly, the ownership rule can only use the geometry it receives. The measurements cover these bounded crops and the specified sampling geometry.
+The model and scan are the public Paris 4 student v12A 4.8 µm predictions and the associated 2.400 µm scan `20260411134726`. The reference uses Vesuvius Challenge's September 18 ink and supervision masks at 9.6 µm. The comparison measures projection on this scroll. The released upstream detector may already have seen parts of it, the reference annotations include model refinements, and the assessment did not score letter-by-letter reading or discovery of new text. The larger w07 image is a separate illustration.
 
-## Method
+On a second official Paris 4 ink field, the older v3 78 keV map sampled at 4.8 µm, the same settings improved mean average precision from **0.718 to 0.800** against five planes, again on all six segments. The tuned fixed band scored **0.809**. Mesh support improved the overlap-stratum adaptive score from **0.678 to 0.756**, again on all six segments. Both studies use the same scan and the same assessment regions. [Second-field scores](evidence/ink/older/segment_scores.csv)
 
-Each complete TIFXYZ quad becomes two triangles with a fixed diagonal. For each output pixel, locate its point \(p\) on that triangulation. Its local part of the surface consists of cells within a configurable UV neighbourhood of the source cell, with a radius of two cells by default. A depth sample uses up to eight trilinear CT voxels.
+[All segment scores](evidence/ink/primary/segment_scores.csv) · [Frozen assessment plan](validation/evaluation_plan.md) · [Methods and limits](INK-METHOD.md) · [Data and model attribution](DATA-LICENSE.md)
 
-Let \(q\) be a contributing voxel centre, \(L\) the union of the local triangles, and \(F\) the union of the remaining triangles. Let \(D(q,S)=\min_{s\in S}\|q-s\|^2\) be the squared distance to a set of points, with infinity for an empty set. The rule retains \(q\) if \(D(q,L)+\tau<D(q,F)\), where \(\tau=10^{-10}\max(1,\|q-p\|^2)\). The distance to each closed triangle uses the face projection when it lies inside the triangle and the minimum over the edges otherwise.
+## Run this on a crop
 
-Because \(p\) belongs to \(L\), \(\|q-p\|^2\) is an upper bound for \(D(q,L)\). A foreign triangle can change the decision only if its squared distance is at most this upper bound plus \(\tau\). Each tree node's box encloses all its triangles, so the distance to the box is a lower bound on all of their distances. The search prunes a node only when that bound exceeds the current threshold, with a small floating-point guard. It then checks the actual triangles in the local cells. When two local neighbourhoods are disjoint, the same voxel cannot satisfy the strict ownership inequality for both.
+Use Python 3.11 and the dependencies in `requirements.txt`. The input is a TIFXYZ chart and a registered 8-bit ZYX ink array. The program writes a PNG, numeric ink scores as a float32 TIFF and a NumPy array, the chosen depth, and a mask for mapped pixels. It also writes a five-plane reference using the same rays.
 
-The output renormalizes the original weights among surviving CT voxel values. If every eligible voxel survives, the weighted sum is identical to the baseline. If none survives, the intensity is NaN and retained weight is zero. The retained weight allows downstream code to distinguish unsupported depth samples from physically dark voxels.
+```text
+python -m pip install -r requirements.txt
+python -m validation.verify_evidence
+python -m validation.case_data --scroll PHercParis4 --names w07 --data validation-data
+python project_ink.py --mesh validation-data/PHercParis4-w07/mesh --array https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/representations/predictions/ink-3d/20260411134726-ink3d-20260926084000-student-v12A-25000-c7766be9-L1.zarr/0 --volume-factor 2 --uv-level 2 --mesh-stride 4 --xywh 6576 5376 384 576 --out w07-demo
+```
 
-## Reproduce the submission
+The example uses 9.6 µm crop coordinates and a 4.8 µm input array. `--volume-factor 2` maps the mesh from the source scan's 2.4 µm grid to that prediction grid. `--uv-level 2` expresses XY on the fourth-resolution chart. Use the actual scale factors for a different scan. For a same-resolution source and chart, both defaults (`--volume-factor 1 --uv-level 0`) apply. Choose a crop inside the chart. Output from the larger example is illustrative, and for reproducible scored tiles use the benchmark below.
 
-Tested with Python 3.11 on Windows. Run these commands from this directory.
+## Replay the assessment
 
-    python -m pip install -r requirements.txt
-    python -m unittest -v
-    python reproduce.py
+The offline verification recomputes every table entry from the bundled predictions and labels. The online replay fetches the published meshes, sparse annotations and the required chunks of the prediction field. The full base projection study uses about 0.8 GB of probability chunks plus the TIFXYZ meshes. It does not download the full volume.
 
-The replay downloads only the necessary chunks from the public HTTPS sources. It verifies SHA-256 hashes of the inputs and reference evidence, reproduces the geometry-only crop selection, rerenders all four cases, and compares the results with the supplied evidence. It independently checks 256 rays and 22,016 depth samples with an exhaustive box search and a separate Gram-matrix distance calculation. It checks 25 centre-plane pixels against an official VC3D bilinear TIFF fixture and verifies all 837,120 intensity and 837,120 support elements of an OME-Zarr round trip. The native TIFF control checks the coordinate convention. The paired renderer uses its own piecewise-planar surfaces and vertex normals.
+```text
+python -m validation.case_data --scroll PHercParis4 --data validation-data
+python -m validation.bench_projection --which all --locked --data validation-data --out validation-output
+python -m validation.audit_projection validation-output validation-report
+```
 
-On an AMD Ryzen 5 5500 under Windows, a warmed four-thread run processed the two 109-layer PHerc.1667 crops in **7.62 and 6.74 seconds**. The previous local implementation took 83.85 and 105.87 seconds on the same crops. The baseline, filtered intensity, support and witness arrays matched byte for byte. The timings include mesh loading and indexing and exclude output writes and network access.
+To replay the second field, use `--older-field` for both commands and a separate output folder. `python -m validation.verify_evidence evidence/ink/older` checks the bundled secondary scores offline.
 
-[The evidence manifest](evidence/manifest.json) gives source versions, crop coordinates, apertures, and statistics. The four NPZ files contain the paired float32 stacks, relative interpolation support, witness triangle IDs, and raster metadata. [Data attribution and terms](DATA-LICENSE.md)
-
-To regenerate the comparison figure, install Matplotlib and run python make_figure.py.
-
-## Render a different crop or export the output
-
-Pass the level array directory or URL ending in /0 for a conventional OME-Zarr volume, together with its matching TIFXYZ mesh. The mesh coordinates must be expressed in voxels of the chosen array. Zarr v2 scalar ZYX arrays may be raw or use a supported Numcodecs decoder. Native VCD3D shards and Zarr v3 require another reader. The TIFXYZ reader takes coordinate-plane-resolution TIFFs and an optional same-resolution mask. Crop coordinates are in flattened pixels from TIFXYZ node (0, 0).
-
-    python owned_render.py --mesh replayed/w013.tifxyz --array https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr/0 --cache replayed/cache --xywh 3692 4060 96 80 --radius 54 --output example.npz
-    python export_owned_zarr.py example.npz example-zarr --voxel-um 7.91
-
-The export creates separate OME-Zarr v0.4 intensity and support groups plus a signed offset list. The Python entry point is render(surface, volume, x_values, y_values, offsets). A native VC3D port would hook into the trilinear tap stage called by vcr::grid::sample through sampleTile in vc_render_tifxyz.cpp. It would preserve the native ray geometry and apply the ownership test before reducers receive the samples. The present tool is a standalone CPU renderer. [VC3D renderer source](https://github.com/ScrollPrize/villa/blob/20d3626e9ef32ce2cb0be3f75a157c4375d815a9/volume-cartographer/apps/src/vc_render_tifxyz.cpp)
+The earlier **CT rendering experiment** tested the interpolation mask directly on PHerc. 1667 w013, PHerc. 0139 w035, and PHerc. 0800. Its implementation, evidence and OME-Zarr exporter remain available in [the CT renderer documentation](CT-RENDERER.md). The Paris 4 study adds a downstream projection in place of using changed CT intensity as a measure of ink recovery. The work was developed with OpenAI Codex assistance.

@@ -1,0 +1,25 @@
+# Method and evidence
+
+## Projection
+
+For each flattened output point, the renderer samples the probability array along the normal to the TIFXYZ mesh. Each trilinear tap is also checked against the traced mesh. Support is the share of interpolation weight whose voxel is closer to the pixel's local mesh neighbourhood than to a nonlocal triangle. See [the original renderer](CT-RENDERER.md) for the exact distance rule.
+
+For the evaluated 4.8 µm array, the ray spans integer offsets −27 to +27. Let `p(t)` be the interpolated probability and `s(t)` the retained support, both in [0, 1]. The adaptive projection operates as follows.
+
+1. Weight `max(p(t) − 0.22, 0)` by the larger of `s(t)` and a depth prior with a standard deviation of seven depth samples. This gives the centre of the trace some tolerance when the mesh and predictions disagree.
+2. Blur the weighted mass over depth with a standard deviation of one sample and over XY with a standard deviation of 24 output pixels. Add a floor of 0.004 and apply a centred depth prior with a standard deviation of 13 samples, then take the best depth at each pixel.
+3. Smooth the selected depths over XY with a standard deviation of 12 output pixels. Multiply the original probabilities by a Gaussian taper centred on this focus depth, with a width of nine depth samples and a floor of 0.15. Output the maximum tapered score over the ray. Save the focus depth and the original trace coverage alongside the image.
+
+The score is bounded by the maximum of the original probability samples on that ray. A high score can still be wrong if the 3D predictor responds to background or the focus follows the wrong sheet. The mesh support changes the focus estimate rather than imposing an unconditional cutoff. Without support the depth estimate uses the same procedure with unit weights. The output scores are useful for ranking but have not been calibrated as probabilities.
+
+## Assessment details
+
+The seven locked arms use the same mesh, ray positions, trilinear interpolator, publication of the 3D field, and common evaluation pixels. The five-plane arm represents the max reduction used by Villa's spiral rendering script with five slices. This is a paired implementation of that reduction on our sampler, so it isolates the choice of projection. See the pinned [Villa spiral renderer](https://github.com/ScrollPrize/villa/blob/20d3626e9ef32ce2cb0be3f75a157c4375d815a9/spiral-fitting/render_ink.py) and [VC3D offset builder](https://github.com/ScrollPrize/villa/blob/20d3626e9ef32ce2cb0be3f75a157c4375d815a9/volume-cartographer/apps/src/vc_render_tifxyz.cpp).
+
+The prediction grid is level 1 of the 2.4 µm scan in physical units, even though the September prediction is served at array path 0. For benchmark geometry, every fourth mesh node is retained, and level-0 source coordinates `p` are mapped to the centre-aligned prediction coordinates `(p − 0.5) / 2`. The label masks use the chart at level 2. The output rays follow the centres of their 4×4 source chart blocks. The same decimated geometry and mapping are used by every arm. Thin gaps in the original mesh can be affected by decimation. On other volumes, keep the correct mesh scale and verify the registration.
+
+The locked tile protocol is reproduced by `validation/bench_projection.py`. A tile must contain supervised ink and supervised background. The overlap stratum ranks the incidence of nearby nonlocal triangles along regular probe rays. It is designed to stress the mechanism. The other stratum samples tiles with no detected overlap on the probe grid. Published labels supply eligibility and evaluation. Their scores do not select tiles. One study fits projection settings using two calibration segments and applies all settings unchanged to six physically separate assessment segments. The masks and outputs for both are bundled, with coordinates and the upstream input hashes.
+
+Average precision is recalculated by direct score grouping as well as by sorting individual predictions and accumulating true and false positives at distinct score thresholds. The false-positive rate at 80% recall uses ROC interpolation across tied groups. The per-segment report gives the reached recall for the adjacent deterministic cutoff, which can be higher if a five-plane projection ties many pixels at zero. Counts are pixels within bounded crops. They do not count independent strokes or letters.
+
+The main comparison is fairly strong against a short or very wide fixed band. Its comparison to a tuned fixed band is mixed. On the main field, average precision essentially ties, and the tuned fixed band has a lower average false-positive rate across all points. The no-mesh ablation isolates how much the geometry matters in the overlap stratum. Those results are conditional on the public predictions and their supervision, with no new model training or human reading review. The intended integration is a modular projection stage between a registered native 3D ink field and a flattened preview.

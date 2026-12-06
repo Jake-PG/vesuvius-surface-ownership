@@ -6,3 +6,7 @@ The MIT licence applies to the original renderer, utilities and tests. The CT co
 - PHerc.0139 scan 20250728140407 and w035 mesh 20260317000000, and PHerc.0800 scan 20250521135224 and mesh 20251028213516. **Vesuvius Challenge – CT Scans of Herculaneum Papyri**. [Vesuvius Challenge Data Browser](https://scrollprize.org/data)
 
 The supplied evidence renders are cropped, resampled CT intensity arrays. The package records the upstream source identities, voxel sizes and reproduction settings.
+
+## Paris 4 ink projection
+
+The Paris 4 study uses the public 2.400 µm scan `20260411134726`, TIFXYZ meshes, September 18 supervision masks and ink labels, and the student v12A and v3 78 keV 3D ink predictions released by the Vesuvius Challenge. The derived comparison images and score evidence retain the source data's CC BY-NC 4.0 attribution. The original projection code is covered by the repository's MIT licence. See the exact object URLs and hashes in [primary sources](evidence/ink/primary/sources.json) and [older-field sources](evidence/ink/older/sources.json). Closely related resources are the [Curated Datasets](https://scrollprize.org/data_datasets#ink-labels-2026-07), [Paris 4 detector model card](https://huggingface.co/scrollprize/ink_paris4_3d_4.8um_gambiarra), and [2026 paper](https://arxiv.org/abs/2606.29085).

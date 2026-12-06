@@ -3,3 +3,9 @@ __pycache__/
 *.nbc
 *.nbi
 .pytest_cache/
+
+validation-data/
+validation-output*/
+validation-report*/
+projection-cache/
+w07-demo/

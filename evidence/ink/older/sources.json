@@ -1,0 +1,658 @@
+{
+  "study": "v3-78keV-4.8um",
+  "labels_and_meshes": {
+    "PHercParis4-w00": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "6a9a3afdb86a854e489ce16be7432a94a6471ab9a79522b7482329148dd0733c"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "dce79d5f624ad96e7f58a74626dea7e589b9fe8f692daaacf452553b2da3736e"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "13e29c977a41c187a60dcbbd93ae7e1191bbdb1e0292da679a2fe51f6cdddbe8"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "dce79d5f624ad96e7f58a74626dea7e589b9fe8f692daaacf452553b2da3736e"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/mesh/20231016151002-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "b5b68944e85dfdcbd89ca7fd365b5aea7c1043583fb80946ed8dd537d17589dd"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/mesh/20231016151002-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "e416c947e0d29aa50466ce5044965a01cace31749dceb3a7885bb45a03073d90"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/mesh/20231016151002-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "f36ec5ad3418b13a0e4354ac4fac76ecfdc8cf84862d18be071ab3fbde9ee736"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231016151002/mesh/20231016151002-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "6bd22e7e7a87b29075e9d2897c7171b72c30ba4b0864405f590d752dc0a6e58d"
+      }
+    },
+    "PHercParis4-w01": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "1a6c7de466715146d45dbc2a9ff45a51e56b538808ab77e1caec2e3caec8258d"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "bb61c9cbc8135ea6287887dee83716a0685420617c504a792bf624026c14bf83"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "4f54306beaa7e6e9d72da68e950eaab12c41e027a66fa1d22370605d0d7f7ae8"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "bb61c9cbc8135ea6287887dee83716a0685420617c504a792bf624026c14bf83"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/mesh/20230702185753-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "4b39233839ab7e818ebd7bf12a4592655c705b9ed94771dc8590bf047b98ddca"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/mesh/20230702185753-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "ee5c6e63339bc6698473381267dd0b04599c09897f14a2ea6d34b4e991c01d22"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/mesh/20230702185753-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "a889c461f669567e85e7ab55936f0e5783eed28e019cf52303378c39997e6c27"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230702185753/mesh/20230702185753-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "105c2716274077c3c832765ae6c0885cf679b2cbdef9f89a49875b1ee12fb84f"
+      }
+    },
+    "PHercParis4-w02": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "c4201d5c70bea2f82a6424eff1ac73db39f0866e9da30eb04d0859a6cc6effac"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "b03fb455cba9a02bf6060cbcf2b6f3604d80db295f1f2d5c742d59f98ceb0ebe"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "cf8ecc0529f2d0973b001313007bc1c30d9408e4f501d3b0a0eb6edbdc2cb4f3"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "b03fb455cba9a02bf6060cbcf2b6f3604d80db295f1f2d5c742d59f98ceb0ebe"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/mesh/20231007101619-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "377cfc0ac4422bc74dbb1859afcf6e585f628e26a95af0e6cf69c0b7f50c32a7"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/mesh/20231007101619-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "3718128e1c36a609f9ce08bf047d5746e24f2b770085a8002133d102912e59b9"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/mesh/20231007101619-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "404462eac9235158328ff470827a9af92daaa13606d9b34978f35321bd9f4ee7"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231007101619/mesh/20231007101619-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "6e5227156180aac4d7c371cad7bef45ea47d9e28b73e5099b2f4b65f99c32083"
+      }
+    },
+    "PHercParis4-w03": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "623db16e7fdc56dcaa1faf6d33fb89ef076850fbbff6a51ac1aa4d32fe5a35d2"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "53d8ee08ee7a88cf20dba12fa8243fb4a72d7c759cbde0dbe656eebc111fe538"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "ff3938e1896d5c372cca3741c887e68a996c622f7f38cddd4df7949d6cc2e9b3"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "53d8ee08ee7a88cf20dba12fa8243fb4a72d7c759cbde0dbe656eebc111fe538"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/mesh/20231106155351-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "be668d0d753fe2edebea69e024e68de9a08ca45c472855e2dfa3edca48241e72"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/mesh/20231106155351-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "1d9cff107db5860caa1331f29ac07a0f85b2d1b72bc68df770e7548e491635c7"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/mesh/20231106155351-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "86bcc301b607e5a61b1a9d0b54b4043eaf31f616933117994d8369e6551313c0"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231106155351/mesh/20231106155351-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "85b4e74cde37bb26ca6d7ab26cd83d5b511bc21a458eec0e2ef3f41e727e48fc"
+      }
+    },
+    "PHercParis4-w05": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "2b3bc4c8cfe8fdd0ff852d49a8a59d0a54930ed232b9bb0dbdf6bc7b96e852b2"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "d5e850481744657c7d338b9ed6b1ca80bc7a41badf672f734c7cac72d80fc15a"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "cb81775dbff45ed295313b120db4daca983313c36c3fd7c446ca77c8a8dd2591"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "d5e850481744657c7d338b9ed6b1ca80bc7a41badf672f734c7cac72d80fc15a"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/mesh/20231012184424-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "09f1cef1d7c017c864e409efcc4da54e8237b96ef920a2bd5771780a209c8695"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/mesh/20231012184424-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "cfd98c9f9c8bfaa1c1f4263f2ce81c0231713e7d01aba0c61990ece33a3f699a"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/mesh/20231012184424-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "ef2e424df7c81e7192d781cdb67ff74bdab2b7551c6f650831585ef5f2497de3"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231012184424/mesh/20231012184424-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "d932e84fc880ee131075a6ce2e2b97fbf1d8cec8935baec22e4a84b3e0c3b266"
+      }
+    },
+    "PHercParis4-w06": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "5b9ed1cec919e6efbd87ac5b30d754f2665320ab08c681ae5d81eec87cdc2ae5"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "1ab0a88bfd8938a72a033439fdcd4f580e718d524f5c97faff04d88c6443d068"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "41e8ae3180ded68a3cbfcaf661a595a7125a88f591f50c0cf86072379b69c618"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "1ab0a88bfd8938a72a033439fdcd4f580e718d524f5c97faff04d88c6443d068"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/mesh/20231210121321-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "c7934b4529a3f275dfa0f380ad7f412d3be92ad14262b552146aefd364433f9c"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/mesh/20231210121321-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "1fa70795c102d90a569361521d1db97c971cb95ba623f73da122551d98a4f920"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/mesh/20231210121321-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "7e051db621b8db6cccacf695fc81aaffa0f35b33d8dc778abda80205391b0f76"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231210121321/mesh/20231210121321-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "05a781e471aa4ce3ef066f01f0716a9ff08a8fd30ae8d1689aa7497c90450cde"
+      }
+    },
+    "PHercParis4-w07": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "bc406f34189adae3ab9d41b6799613f387a9d1a12c1d51e4317031f7da1fba85"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "5a7a09da637bee5db0bf7c60a91ce4763e0cf371c5322ac60844193c1c12952b"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "e66dee944ad01d5bcd9b149849da896b17596a2cf5a698c78cfd60e917de50ab"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "5a7a09da637bee5db0bf7c60a91ce4763e0cf371c5322ac60844193c1c12952b"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "43e871d776061a57a94cdf7a6acee5e87064506ec79cfe21ff8b6a6b64f81423"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "345499be68ae080f78c4ba309aa44f536fbf7184918d87dcdeed94fce2e51d56"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "f5b08436542b041068fb0e166036d7cd833bc67134d37d2b26f7704e82ec349c"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20231031143852/mesh/20231031143852-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "07146605aa833faa61bdcccce24f0350827eea0d6b1f1b0ab256be2e8eee6dfc"
+      }
+    },
+    "PHercParis4-w09": {
+      "inklabels/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/c/0/0",
+        "sha256": "e71a9adf2be0f11d1db6c305b190ad5dd3bda17143098256e79011d298f9e52e"
+      },
+      "inklabels/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/ink-labels/2.4um-volume-20260411134726/20260918/inklabels.zarr/2/zarr.json",
+        "sha256": "6f04bdc88fc7295ce888766b3c8bc0c2d140757a38f6a3089814a8a409f7199c"
+      },
+      "supervision/c/0/0": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/c/0/0",
+        "sha256": "c68a93b788b813d93fdfb1080d5ea16fcf46afd9e3c1b3936a56db93867fedeb"
+      },
+      "supervision/zarr.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/ink-labels/2.4um-volume-20260411134726/20260918/supervision.zarr/2/zarr.json",
+        "sha256": "6f04bdc88fc7295ce888766b3c8bc0c2d140757a38f6a3089814a8a409f7199c"
+      },
+      "mesh/x.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/mesh/20230929220926-on-20260411134726-2.4um.tifxyz/x.tif",
+        "sha256": "d3d8a0c9bd01f053e0811353368c24b9bcea622c5bd7f3930d77fee7dd417bb0"
+      },
+      "mesh/y.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/mesh/20230929220926-on-20260411134726-2.4um.tifxyz/y.tif",
+        "sha256": "acb72c471efc7c66fd6709e2d121ac7776ac6e8b6adb2ad2326a4429a8db59b6"
+      },
+      "mesh/z.tif": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/mesh/20230929220926-on-20260411134726-2.4um.tifxyz/z.tif",
+        "sha256": "bfd68e771edd4660728ea6323d060a57efb1c4ca0254e5efa71b7ebcc872fcc8"
+      },
+      "mesh/meta.json": {
+        "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20230929220926/mesh/20230929220926-on-20260411134726-2.4um.tifxyz/meta.json",
+        "sha256": "5af018c7da1ce401d26012fa97327c24394e32197230ffada03d5eb8fa4cbdeb"
+      }
+    }
+  },
+  "prediction_array": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/representations/predictions/ink-3d/20260411134726-ink3d-20260428123845-v3-78k-fullsup.zarr/1",
+  "prediction_chunks_sha256": {
+    ".zarray": "b271ee08fc2814b4d64392b8fe9e0612f5f10e6e8315bd4f1d97b8713cacf990",
+    "100/31/39": "0f2ee7dfb9ba50a4a030e13265cc35d5d15e35baff949f6c98e103633cb1cde0",
+    "100/31/40": "b6f9407d66c24e11653e8009ba657122eb7502fa0e46443e0ebca188e1102b76",
+    "100/32/39": "51c55d2ebfe4363bace662f2a045bedd916272a09e51b669ae6f0b8652531c52",
+    "100/32/40": "15ea5ce4d70aecd982d6e591a04ab70011d27b124d04c92e076b666298e50369",
+    "103/34/38": "70bd88c32b3eb07441760e8963c3b59cf6d648cd78fdfebacb5a2f9333c44874",
+    "103/34/39": "2aebecc5f496d9e26a65efba227d3dbbd5731fb4e5e7d1fb4e85e21dbee47237",
+    "104/31/31": "49ad634e232862a4e15d88b32cb047cee5940732775852319389193cdd622912",
+    "104/31/32": "d924c1180affb8c8704cf36e5bcdc9a04b0633508e94c5b48d6ddb266e135a07",
+    "104/34/38": "aeaf5567d9c5f6de399bae7ed290bb7159720e7b3fd9918c7d2c14d195d96542",
+    "104/34/39": "2356990b0dfbfe229627938bacbb7196bde7fc2b24e4a5c10d97449f4f0a52a1",
+    "105/31/31": "628b4ec2d1ac1fd7d8dabb45ad2d4fcc32560468d0543b9bada886888b7f55bc",
+    "105/31/32": "c9328992403ebe8a6df61095f153cad29e7ae912a6bff50dcd0e596582d5ce00",
+    "108/36/30": "9ef280aebeabde75497cb72b84700b7fa046beabcaf9be5ddb480252ff798dd4",
+    "108/37/30": "9f007225ccdae69c23341e0d3803c51c3aefeb028d5d9e77d842c7a96b0a9334",
+    "109/32/30": "1898c07efdda728ba4ce50592f025665be611beddd9d29503d04795e75edb9b2",
+    "109/32/31": "71985ca7b3eef5c019345e13f457ac2e21ccabee978ada3b8cec30c89b6d002c",
+    "109/33/30": "7712b16b89147226bccac76a911ece856c85a9b27b66578c174f50f922287204",
+    "109/33/31": "10a2627722b19af92f04d6b1c2738c51de12c50b606fb509051a6b9a0ed8e2ce",
+    "109/36/30": "2619f2e246399d14e9d1839e02f144c30703d3e52b387f974b2d4e8b5fc78434",
+    "109/37/30": "d2bc812cef8af15803e5b1937d600c8a7039d0a54eef53663e2e4755d3d96f4f",
+    "110/30/33": "1cfd388091f1b01c292b9ad8820511465cf27e41c0bccdadbdf1c7a326072375",
+    "110/31/33": "6767a3173477acc191f139a15d370682571961a18ed8d218e82f20537059441e",
+    "110/32/30": "29782e3b2c873602ddd25f18c124df3a948428230d98c8887c3bdd4640349cd3",
+    "110/32/31": "bc21a465c32779a2b442930e87dd34de1cccddbc4757d88429ee4dd18d754d82",
+    "110/33/30": "c3c4f89e433fcad6f05d2b2688ccff4f2c55cef9ee7baf1920e52d4bffcfc041",
+    "110/33/31": "476ecbcdcafff2ea8ec745ccc4f1829bdbf5d47357b57111218c1eae35e02a9d",
+    "111/30/33": "b1e9fe73ace3622befa8989979904e7bbe9976da994a527f3075db66c352d7dc",
+    "111/31/33": "0ec13dbd9fb111feeb6e80970032919ead4c918bb6507c448f6b5a5e89e9e905",
+    "115/34/38": "13ca274a4c731a0601a71c35b1697a666ba4732b7217f9e0d0510902c913ba05",
+    "115/35/38": "e59e0a876cabea11788365384afe3f19c8bb369366bc8a23b2a67611a6e1d70d",
+    "115/36/35": "ab924573e8815366d3fc44bed9ffca77880d420e3be48b676c7feead8966c0a5",
+    "115/36/36": "5a84ecf76b9b58a9a24ff77c3e6a3a7ea5e21c1aa1b0be6b327a21d14f0c1277",
+    "115/37/35": "6c0c5ff1043d13f7cd7b988d71768b2100cc69218b806d34ded9463527a75c14",
+    "115/37/36": "02c0c11eaeb33af1a1e71ca71be41624003c74743995a9b3d45f895fa0c574e6",
+    "116/34/38": "105ad06959c9a0c7c5905c991fe475671698665467b8da119b243e55376e47c6",
+    "116/35/37": "0238f5284c2b81c18916d128f93c8523f4638b0a989c600fcdf3e18b9cfc33d9",
+    "116/35/38": "219e813677618454e97b54f46ad0e96453c323323dfbb2b7306733cd68ed8c9c",
+    "116/36/35": "f05f77cf3a487f80871fbc8dc2c3b9d66942750df33cc22f298abb26592f633f",
+    "116/36/36": "0edbe562ad8d94e8aa2445f15d26186bfe655deaefff3e2fcb48bfe0a688e239",
+    "116/36/37": "de6dfcebd3d44557e241d55e6f5a1370aad96725157ee5510cf8a15e98613d1b",
+    "116/37/35": "6d3da00eccfe22827783f52c4f4651ec3f9c34c84ab7f959050e29b8727220a3",
+    "116/37/36": "9fceefd76c9df323f9649704f584851c1606729d1fd6fd6675ffcfbee395b42d",
+    "117/34/38": "ce46ea87a2131b5d7f98eec0c4a7fbb75e058d102d4c05bf7611416fbcbae00e",
+    "117/35/37": "374ea153ef219b31aaf605cc25718e1144d9131d8b87185815a8d0100e0ee87b",
+    "117/35/38": "646b05023b5a374380fd8206d9067ac3fe25807256d85668d25293cd1117d227",
+    "117/36/37": "1eba88be273dd2eab118ec24b038c9c9e96c778ba61ef496e16541a31a622b36",
+    "117/37/35": "35e70246053cc661a5519ae95f80a2016566274b1bd212a98763db5f6465331b",
+    "117/37/36": "52404b4d7f755a645ac1e70d4851f5839ebf359fd42aee00fbcdc44d2b58540a",
+    "118/34/38": "903bd839d37e006880ff2a80243ad0413a6fa86de264e7596c081c98263c0d8a",
+    "118/35/38": "9e45b839a89d621a91fb13751e62a7af3e6a9632b25399f30cb3d608ed8421c0",
+    "119/42/35": "133aeb1740e50ce077122976bd50100ea3d47508e6ed39f2179a99e5fe94dfeb",
+    "119/42/36": "9d392b102790a4cb8d1f75bbd8f2198010d8fc34d5a25d3ca58d79303f8bf327",
+    "120/34/27": "0639b97c770936d3824015d252f7dbaac72ab6479c87ea6873e227a286859dec",
+    "120/34/28": "9bd68b43b1ab294d933ef98d3f9e372f28a0f4e9a2998e0ccfc0e6b2ec730269",
+    "120/35/27": "bde46a9fd29e53b946c3b85bbd92da3ddca7b2dce1bce89409b6b56da5058eac",
+    "120/35/28": "a582255132d0a4c9c4f6a7bf9484e4613ca4b0c9a475e10f883a0486dacd9120",
+    "120/42/35": "36b7e7b5d08ff8f7cee77fe3e1a7a4a1a5a5316dcfbc2717edb9a60441d88406",
+    "120/42/36": "53729cb5142b531a0edb0305f38d01106645482c6e20c69a6a02ea2c41eed358",
+    "121/34/27": "4524613e1c0dc2a6b2dafbecb67751b8352754bdfbdb8ecb45b15a864a6aa82a",
+    "121/34/28": "1afe973e1985735b4ca4427eb20ce4d94a131aa6255c0694858f8d0c2b721006",
+    "121/35/27": "034d7825058765a356f14646ea069fa9b74cfe694f30ee0091506bd9fc1c6415",
+    "121/35/28": "84227d3d3378ff26903444fd3dd278c518b89bdf1f5aeebb9e83d80934141087",
+    "122/29/36": "3e9dd99464eeeb4f77c467485509c95da1c5aab2f94697ce55fa641b66f30270",
+    "122/29/37": "6788e69a5a081d1db0057ce8885d132ffae3cd2dc630fd31144cbf691902ef4a",
+    "122/30/36": "6157ae668674eaf67566782d867a75c110a91b97a31cd7cdfe6ce0b9902eecab",
+    "122/30/37": "f31907507e6f31425eda6f84d9080a7c464499ab54e0eac49e34cba2c70b7b41",
+    "122/36/37": "bb6fb5166fe1354842500119eb2b67a9fdca4393572672ee6ddc85d1e85319f5",
+    "122/37/37": "9ef72d68b6b3e03050aa1676516573d50b55e4aded8561dd98fb5c601df32e1d",
+    "123/29/36": "37082b87c12d6ba814c994a944eeae123b83923bcf0c82779899296f08c27bcc",
+    "123/29/37": "625c2fc2f8dbd8df40d9a25bfaa2444a2c3fd15ac74c7c93179fcef3a86893b7",
+    "123/30/36": "cff6f0af590c54f6da6fc283478c5edbf196547d644085db6c25c1a48d145f5a",
+    "123/30/37": "60a2952aa4059ee671516da4d94e18f42d30e461c3e4a0343a1880a29d202868",
+    "123/31/30": "9f6938cbd4b2b52714e52c6ca14e2ef067702149db9b9740da085ed8dd70a7c4",
+    "123/31/31": "769b8a68121c418d8c402536d69e1c50e1c1ba189387e8f674060c87b8536f18",
+    "123/38/29": "144e7445731818dbe126cc45238cadb260438915192269d280e9c42a0e08b8c2",
+    "123/39/29": "b91067ac32918b75e5f81e99bba4bd942791a794b23315ff60ce57b2b5ad803b",
+    "124/31/30": "4e8ed1a8210faebd8b1722086cfe368ca9beffce3bdc524aa44dca50c4eb52c7",
+    "124/31/31": "c78c3517d3831f3f10472235f29f7b80eed2d84f5aa30d920facee90d0f95f05",
+    "125/41/34": "e0764d6abbde1baea46b3bb846d73e923677b1737a3a0c7c64f3a623f5227454",
+    "126/32/30": "9af5dce7dc8e14fffb6f81b81368e6994df2b99b9833251647c8e07bf30eba48",
+    "126/32/31": "d4ccbca567d21b616954269bf27184c56910e37e7a228ca84d63ee638367fbcd",
+    "126/41/34": "c01eeca540d14901224ed4f0600277b70d1d90fd722e0d57dcb76f7540279133",
+    "127/32/30": "5d262ba10a38203d9b97b84e5fe8497fcf83bcb423a036888587cbc0c96eb8ac",
+    "127/32/31": "93e08ef39eae7eb03a5aabc1656da8e41122b1e6c374fd7257580ae43edcc684",
+    "128/36/29": "cfadaa7b60406a1fcb71be863bba2e31f78fa44a9cb4e25fcd9713741513ca0b",
+    "128/36/30": "66dd2fdcf453f1d743fc1ac61ddd26d8902c50ba95bd46009e6f9c43aaa8e409",
+    "128/37/29": "a0031dd11dcfc2a498f097a64fd0a41ba61791ec1ef71fbf4ae53d6fa77fb51e",
+    "128/37/30": "fbae7248a174204a4aa683fda297f112c075e5da0ccf4cb7618a6ee5b19fa965",
+    "128/41/35": "755e8724066ee4ce4e247f4b1820b894ad476a682d3a3fd9b21c169e47842732",
+    "128/41/36": "3befa954384dec9fb66e1e8ce1fe40b978a3fd6261bc7b71285833f49da4fbe3",
+    "128/42/35": "f1b7d6604496ecc6fe642b15c59534c0d48bd06b17cda2d700c3a6ba8cdde365",
+    "128/42/36": "8b5d6a8f7eb9c60b24d5a2816ecbb0d46b546a02f8149313231d4348bf9738a0",
+    "128/44/28": "2a6bb0b790ef1685449c087692357b285d72a2359fef777a94b8534940121618",
+    "128/44/29": "bb1e5574c9e0788083f598df68993d5b0ae7c4a0c2250bc82af9081c623ffe9c",
+    "128/45/28": "90107d6a26d2066a8dadd835e0acc3249a353ed8e7ac9ab7dcee6142fc182d35",
+    "128/45/29": "013ddd5d447b0c52d975ed3e0043f5d53e572e5bf16f7cacbeda7df0d32a8add",
+    "129/36/29": "fa750a3c1af82ca8f9267e555afed4bac6bd15ad02cec93739a8cfb0eed2accb",
+    "129/36/30": "ba758ed5ebb656b759255d935e08ecb201ad0c2cd6f9b1e3489bef72f415e5b3",
+    "129/37/29": "ccfd57fc0380bba470d994d83a391fc62a4687eb13ab8d7a1ff61140d7ce27ef",
+    "129/37/30": "f19b0f7338c859a78c81261902ef32bdcd804e4c8c615c34e1454e7f8b425cef",
+    "129/38/28": "7328187f31e1ecb7c46cc783fb7cac43e0c0cbf27a4ff11e70047328a8f15579",
+    "129/39/28": "1b7256dcf4f7e58991368e4311fb78bbad84525e3ad68ed19b2b0050d6d49668",
+    "129/41/35": "76e5d52a159da8f0b3ad2fc88a8005ea49253ee4d5ed9b8d7061d4599894c885",
+    "129/41/36": "67ac6667f50f6a1b39daf9756b68492624d58b7337a032cdaa1df743d16122eb",
+    "129/42/35": "e91c90326ffeb8a9ad5d3dc5b90c6195f7b6ebc72b06a8fca8be8b3f11cbfc49",
+    "129/42/36": "cc8256d77762ddb7228c542554f31c217076df167b0355a3b71731da49d11829",
+    "130/32/30": "814ed6bc892d62f131daab7b67fcd479b993af831b045cc98f5153f3a5c129fb",
+    "130/32/31": "a265cf25213e24b4b2ab072ec96af96e3164edba1d6a6528a492e7be2003ad84",
+    "130/32/32": "6edcc26240b88c1476cef22360bdfc5d592b4ad4212f247349a11b3db0073777",
+    "130/33/30": "b1c53ae0a162ee9a80b735ca37111e7b41b84265a7075faa7b5d50a3ed315f47",
+    "130/33/31": "f0348e48920673de9e5fbf78a20c14aa88e4716a5d31bc7b967a2c7cbc8ada36",
+    "130/33/32": "75e1dd8b1a621cbc946d9e910b194caf371f435a038571949d277be430ebd41b",
+    "130/37/29": "692cff6ab7411191adef078cb3b312d9f68096450d8e1563a2dec653b75c09b2",
+    "130/37/30": "6ba76050c172e7949eecc18eda55c0141a3c9ad5f3acc4cb2b57a24f97f1e8c0",
+    "130/38/28": "b06bc76df4dc1ea23523d1ac8f230907d270a3a0fe7f368ab5d0234f4b959f60",
+    "130/38/29": "1023aa1f1baf6bb4a5d2379e74eca7b594d5a32556d874731e412fdf08ee0973",
+    "130/38/30": "b3ec2fefea1c79cf66a76d182ca22a23b14c7ac9dfc81243165eb022310c7932",
+    "130/39/28": "370e7b003ad5e418945b02e0cc8d2515b5f2d3c772073dfde2f452affe36a9de",
+    "131/32/31": "49b70feade09066e158f45f59fb6f5aa738e0a92284e9f0a2fe78f0197de4e9d",
+    "131/32/32": "55579a1e1aeea1a3be42dea4fb00b8ac1664eaa387926d4f1d87dbce8e788a0d",
+    "131/33/31": "a951af040d84024e5d7bb6c1d51b47b800e6d6536ff9f8285b6d0c13b270aad7",
+    "131/33/32": "58e93b98d29e2f1180700fd7a72dc085c06a9893efa8a1dea4e949eeaaeb4a26",
+    "131/35/42": "55599228281f5a553838cb24e77532a4e52bfd04bca797c4c76735b13f872a96",
+    "131/36/42": "e404016b0b275611ce4f1e405397d61a3d75fd5f6fd09aef1bfedb1e6cbd1e4b",
+    "131/37/29": "9b823d07027583abfd668aebd501a4ce7111a891a65f3f7d5bbaed564cc83a0c",
+    "131/37/30": "584eb3004aaa4ad0b74a61ec2a70de1d412e5fcf1a476e06cad070ca62db07d7",
+    "131/38/29": "91c3f96adc59abf25f337ff148ffe5697e5f02e2a9fa6cac014cbb0074e2f4ed",
+    "131/38/30": "22984f66cc6602072d84e33d14a1a6144228deb33964f1c00044240c314287e0",
+    "132/33/30": "37f5eb968632dc73d7536020544faeef4959a8f76a47f5b5cfc10c751458670f",
+    "132/33/31": "71883c9153293888721c8eaccc986fc803f9a5129eae2024005946ff35d5a7c4",
+    "132/35/42": "714fef2ca223adcc1dc13fd153fba25cf01ac965fcd175148393c29016f324e8",
+    "132/36/42": "e6880362a8c4dc9ae5a209da5267f87de846aa60c3c26ec9d7ab54fb3167929c",
+    "132/38/32": "bcf44af4297dba42df737689afec848a596d052ebc678e428901d2a6b3f4500a",
+    "132/38/33": "71033650d12cc56554788e54745f578fd91b96ecbeda79e33e08d9c1b73739de",
+    "132/39/31": "984c72d62ec1ccf1e95a417a86a7bfaa19fef89da4227c61d8c1da5f03adaa5a",
+    "132/39/32": "eb0829f68caca5db293c4b311789959e52866380581a528d2a539e5109a83782",
+    "132/39/33": "f1c59829b6ed90e4e04663a270f60c73903174901670a208534988511cdc76eb",
+    "132/40/31": "d5baa6affed2d09bd84262a93b166cbe1093d15f51739e103131ebd35cf299c9",
+    "132/40/32": "4f47ad8eb62bb8030d3e994c73d0e9cb7deaa78d3e8eb07813fdcf38861dded8",
+    "133/33/30": "92f94b300e3fedf9c59e2c2fda6a0405a80bdb4e90eab0104ef8b02967343758",
+    "133/33/31": "a20b5f216547a2bbc8bc7c6e41db0ed230567808c8d4afcf51e43dc0429caab0",
+    "133/33/32": "0f6f120bad1f77c3581ea31c4a842d8b4243bc2c7d11125f35dc9f2d95901cae",
+    "133/33/33": "951720095d87151025bad72ba9c69caa851bbc46836d41ed15a8cbf7b8b8fe89",
+    "133/39/31": "475b0897543ff372ac9022f70cdde6d06a523d2e10acd5955c606cacbe6f60c1",
+    "133/39/32": "55830a78e78f60e8e7eba8daf8a066e4a835de6e59b0cb08a85d39cc0465d1eb",
+    "133/40/31": "ab159e4f3766d39c2860a909c22e771c69b3b29261c9464e6676c60358ae772b",
+    "133/40/32": "a2cdb3f071dbb001e09969e78cc55869d1d2baf17d68609aefeea312beca18bf",
+    "135/47/29": "b726833992f48dffd08ece37a7b16c3679ee62d770b995ac01a9e60fe36e81ba",
+    "135/47/30": "645b65f810dbfdaffa489b2c41d1882a636d3c25179ce93acefa41c5f2350b80",
+    "136/47/29": "61a3fd08ef0c194df32f65f7a030c8f41cfe7c4ae39afce778a6355d1978a93f",
+    "136/47/30": "27e657a529f27e83438f37fe388e9ccac174f4aa87d876a8eed5882a4669d718",
+    "57/24/31": "e21629a3484f9d82addcfa802c615ea7474e8e9768a3975c5817a789e26d3842",
+    "57/25/31": "d128fe75ab8461d0e66bf01da15d4cf1d200fca333adf80120caa140b566e588",
+    "58/24/31": "69d809fb0a6fb57e03a7afb9f3d71a06bb662c9016da2d0176a4a3c3e8eb3af9",
+    "58/25/31": "7ef8b1bf7ead3aa508cad94749f2668a5c7ad2c1d3fa0d8387dbc6214c448812",
+    "59/24/32": "1578c91037887724c47f98200465686b3cfadc0338e01e3c6e95ae002070adaf",
+    "59/24/33": "790b0c84446e3b77bdf03ee73aa99e6a1301fac83417cbba31065412df91bbe5",
+    "59/25/32": "418cb441fcd80499f514d75a74ab64a0a89c0e05d73bc23418f40cd8f57fb90e",
+    "59/25/33": "71ca5fca07b6c0e39e58bf5821ccf2d3536ca07ac370713778e7315ee6332ebd",
+    "59/26/32": "51d3329eaa48b265f4f461ddd4c2f49e5f331b82bab5169729c8215001e1a153",
+    "59/27/32": "a9b58938cbb943c917424ba9bd1928200768070f17ca25e0a524ffff3f511767",
+    "59/29/39": "76ce99fbbba92bb1603f4b6d1ef634f8e9c9b65821af31bcc3cdadd696d88585",
+    "59/29/40": "493917494655238881a2b11f66e6ce54d1a940656ca695d94de4dbd9cd41277b",
+    "59/30/39": "634835a52b040e76e1dcbaf31230d9378cb7e6c75892cbdb07c4776ccfde74b9",
+    "59/30/40": "58a0b40d19e1293a242e05f620a12185970572a2248bc461e3b120f1a8c359c1",
+    "60/24/32": "ed7ef9da1dae3dca1e40baec8d00eace8321358f9daccfdd419a1c8cbffc39be",
+    "60/24/33": "d86d819b85479704bf35b7ddc6a8703c17c0475b4b18e22ed025489d799f1d80",
+    "60/25/32": "bd27a30d290e9f7ad5421087e8722d28c56af2bea026f9ba0baac727d29bab79",
+    "60/25/33": "eb70eed81f042a6c98365ccccd8a4aebe2147d8fe9d96b20cc30f907030b8a32",
+    "60/26/32": "eec393b65e1cce17ee441de1b42d79b958731be2544d9ea93057cdfae285a017",
+    "60/27/32": "46ed2df28c28a3b2d2d4970658b0e226eee7269ee18d36d0d88aa5470dda85b2",
+    "60/28/31": "44270a94d52234610321af95a635c1eb69a1a11f0703146478f7b18db2723c10",
+    "60/28/32": "3c1fc2967bcade3b1b883e1c7bcd5866e8988074c946a9e3f1d165ded54e3601",
+    "60/29/31": "d5443279fb8da8abf08a05fdf5bf409d01889b7088f0d88462db621c9ac5a700",
+    "60/29/32": "00becd0b61c2ab10ee489ea450d1a274e23f0fd73baf30d93eb09c8ba87dc0e4",
+    "61/28/31": "2935ddda0042d684d1a10bf3661ce5be9874a684c0c03b65a1f7ba795cee9379",
+    "61/28/32": "528c8c5680c31250439ee6ae7cdb034a2971b8d46e7632061d46fa94732a5063",
+    "61/29/31": "dd01f7ffa30cd6e41f3fe55740b11a852748bb1350edb94dec842680763b2cfb",
+    "61/29/32": "3eb6fc27ae75f4b942df9adb4b9679d9360383ad1beaa9526637cebb66100b9d",
+    "62/22/31": "91c199363ae17655900d5a445eec5f6ed613ea81194c6df6eeaf84ee22ab5482",
+    "62/22/32": "308061ecfeecaf47d07b3dde19d8797d939b7458f48bd4e12c9ef94bde5887ce",
+    "62/23/31": "c8bd9038ddc8aec340e1c3d74f74cd303b8639d481f16ba9629ba23b82b4e63b",
+    "62/23/32": "185a7a4b3f41302bd298631eb643e4aeb0fab67c437e4e9d500e9b6701fe816e",
+    "62/28/32": "998af3e435782420579c5c9c15ed52fc0071fe360c45ac659ea561134cd2c873",
+    "62/29/32": "55479c4aed1bc1cdede36be820201e0857fc9c3c6c5122d3f901be51333862ee",
+    "63/22/31": "99bee997fe01dcef20d85b0a075866861eba1a6041c35aadd2082260fb1f991e",
+    "63/22/32": "1899689a44da9c0dd697a5ba27c7ab509ef832fd1acba7d716876b21b3dabbbb",
+    "63/23/31": "c1e865f95ebc9cd176bd2971010c0024ac412817998074541b32887bd442b5c6",
+    "63/23/32": "57557cfa8070da381dc4f7ba5841e63f6431123cbb9c8dfde5f354eb68e1627a",
+    "64/27/40": "9199942e4c794cf0a02d71d4c46542c4f9b2a7f0fd37b752e1c5a9dfae2e3361",
+    "64/27/41": "0a48a3e8f0b530476cc78aec3f0b6c46e03beeaf657bf59222d2c10d0ab0954b",
+    "64/28/40": "8655a82cf1d41578f7dabf02098ab79994849b737af10a87c5b24df8ad9e9cca",
+    "64/28/41": "81b2dfa5c7c76bbf733b9d3c1d52cb1452a1a40b0167004ca629fe7e336f699e",
+    "65/27/40": "08bfbf419e24ce03ba94bc9cbc7697664db3b459549a236d76caa36c97606e40",
+    "65/27/41": "e825917bdf80fdd5ba2acc4fc5eb356ca262d066e3e06174966613dd685aa4ed",
+    "65/28/40": "776363f66372ba1cf95299a0df19f8831cf3d8d44b21bed6c3eff05d9ba295cc",
+    "65/28/41": "eee0ab8116528ed18a6bf28bf029096c96295d9e6d562ac1b648f69ed193be6f",
+    "68/23/36": "3a2a045a4ce631015c501dd986f3979bff4ef3eccbf5e3a44258d2546311f5b9",
+    "68/23/37": "59ac19224481e6ba1ad281efb22db5165dffeb75f8b21d963676e1f7d876ac81",
+    "69/23/36": "d87a2583f6d7f304a4b620ad42fd96b0e8c16c179aa3a666b78e90bcd078e173",
+    "69/23/37": "6469b0341b166c1b4475ca7440c91217b13641bb3435d1901fb4b6a493c03f33",
+    "75/23/37": "8a06fdf3566ad9d8167efc374b0fb52c0ddf1edae0650be8c2a2ea1dface8310",
+    "75/23/38": "f7a8df5e76c3f65eb542f4eed298b826675c8cbf02e8bf78c12a84c437e8bd15",
+    "75/24/37": "8339bab424b92c033bd29b4e3d73f77ef78d50e99027b45417b8488f16c68da0",
+    "75/24/38": "fa51b5b06d6de95b409daa0a61507abcb17a909cda2fc4c85129345effcdeb70",
+    "75/27/35": "0f17a582579b9f494122a8dd3f26f69489e1aac3d58bbd3241ca86f65b1db030",
+    "75/28/35": "fc4c5f6a364165a5cc3f1638db6adddbbb77c1950dd241f272f288727e9f8f96",
+    "76/23/33": "fb6ffa2d93c58f97d11ff1f75e5837ab5e423fc5915edfef75b5d7e87017cef8",
+    "76/23/37": "8e25a5a8806c3e1ab9e14d3f8a0a5f875432e59cf4e703c4e1a06de2c4787c3d",
+    "76/23/38": "c3ddd8c246c0f4029b86b10204a0251ba771e87776e1a48bdc99556a58eb70d9",
+    "76/24/37": "6784459e4926f793d9d2784186fa9d889a8fe98510aee4257d596116d06055bf",
+    "76/24/38": "0a090bf0dcfea1d1bc4a1e07cf97aaa2e806fb07600d7e548563ecfe19e25948",
+    "76/27/35": "d6dbdf538e5b246271bee6d09be0b415f6803fc6e8b25b7b5742fa3ad8ae55bf",
+    "76/28/35": "874f85436a2fc82c98d0310ef1eb9d57f22d133f8654b29f301e59c1cfa088b7",
+    "77/22/35": "a9fb59ec6c00ba6b0b0d13a314b79831bbba23ff3e52f25b11b36bc0dd0a9267",
+    "77/22/36": "2bbe3cb6d3f106a5d0ff0b943c1cd9042ef15c766da3d2d2bbe921ce6f54d560",
+    "77/23/33": "a044720f50cb8a64f26efb472e8b99764ad2de9bb3a53a037fb7f94b84f5679a",
+    "77/23/35": "5ebe9d6e315d067d813bf0e6e73e3e88e4f89427cd451fb585655082d18ec496",
+    "77/23/36": "bfe7ae7cfac9eae017f1e2d712b775e214dd3cf351201a2ce33bf5c1ce0fa185",
+    "77/23/37": "fe08fb3943d227f2e3161ce9488e7ea01339cafc79dcd3c4bc7cee71f307c971",
+    "77/23/38": "8c6532d71244bd84a005c1f3c36d57a91ce7e450eab2dd930a5343df73330373",
+    "77/24/37": "9f9e4e2b069fd1dceca72e7edc7d44a17a8fb6078b7101b140b65146d55830ca",
+    "77/24/38": "750cd9d981e6405f00164273c920585b48b9fab6be813fee2e4b77ca836a1200",
+    "78/22/35": "2da65bfc13fe56b17328b5825b7674d34f80e74296696c3b451f18d85624fd2c",
+    "78/22/36": "b568f727d96502346b41a7b503e140bfddf9f12666c6589f240008cb885988ed",
+    "78/23/35": "ea56d6a029e77c13f605e483bb4e11c68a6707fc2e7852b11e022bc0225c6ec0",
+    "78/23/36": "7282342628b322220b2d2c6583857e5b4c4d664652f0aa13f5685978fc57b72d",
+    "78/23/37": "10dbd5df76393140a3f88773556fe25487eaf5b97d64389614e6f8d9dd7f39bf",
+    "78/24/37": "d80f89ace9c214e347993d6e45c8f03c1bd69e5cb597cdda51dfb8bd83dd36a8",
+    "78/25/34": "f1050408d4fea4768b1f03491b83efa09408e7a6b12d96b6d537f4e79b135df2",
+    "78/25/35": "6add3352c424750943cda088b911afd6446c06a897a11ff4f42a8980c3bc32ad",
+    "78/26/34": "2528c3ef92fe743be52fdeccb7572833175aa7ee3c6a9da9c7e274c21b6b95da",
+    "78/26/35": "741b9e430bca4d883ed42db73071983c1a17754f07a6843dfd82646cf8761552",
+    "79/23/37": "009101f44c725b9b841c1bf6dbf3d86f69f45b4b8e465573ae2fe1e7789ddb9e",
+    "79/24/37": "a51d6caeac4b821a73ae5f0b1d99dbaa10da9915e13d977fb4cc0789d81fade5",
+    "79/28/41": "b5a589bb5de42830435279234eaa43e517fd9c4868548224798d1f2438f97567",
+    "79/29/41": "8d161074be7dd3604211d15eaecb90b4123fc2abcb8975d376dd4b4606f3eb49",
+    "80/21/34": "882230e61c1f1225e0f2d992d45e8cfd8f048af88f8996edd3b47844d55d1307",
+    "80/21/35": "ca4dd7e35abd099522a539432fda43d87623c8c33a35448c94e540e62c344a82",
+    "80/22/34": "1ab78a44afaa10c715c1604fc3a724a6f26b18412d6d45b2e357ee17f308d226",
+    "80/22/35": "c6d53f4c409d728b88058d155136835ac849502bce2d0d3d57c52f20ed14b769",
+    "80/28/41": "f9a10f7f7a7676281069204f5313eaefa219a68b2b75cfe47d7ad2eb6be484af",
+    "80/29/41": "f1808011835c6894cd589af228c5a810f6abd705dea7a2865cb03a5478217f9b",
+    "81/28/40": "3b7aa39eae240f3f3b02c8b0f0c3ea68648b233b76db5d1b2dc18917cc93d5b2",
+    "81/28/41": "10b34e3738cc75675ecc70e7dc3b49318c8a387f702f9a8ff88dc4ff4c322472",
+    "82/28/40": "2e438044102192e7c06a7df65acbcdb4f37af154297b6d5b43c102a58d7e6faa",
+    "82/28/41": "c170f40828077cf3bceea0d30f3a5bf66df7c2c35e80dd98ee73927f8540bbe2",
+    "83/30/41": "fd9cc904f35f982f4c2c5bb6b6aa5871f87279ea19c8676074ffc83c880c4bae",
+    "83/30/42": "731e1a49a2836be8efa335f379e7f072856be6d0c129d9b60d8bea6d165ffc71",
+    "83/31/41": "13e34558dab1d6d4ff92251ee6626fa52b95a5cc0b5426231e5e254fdb7df6b7",
+    "83/31/42": "d11e8bb96b4ff692ae83b07eef0de21e92616f202372ddeba1380f10db19944e",
+    "84/26/35": "d483f903307ed7a3fff2d9a7f3730f5d09aa150ec14fa45fa7184dd12c323888",
+    "84/26/36": "70aa5058d640716ee0ba2661baeffad8627e020f75c0889b5b55f5559a588b55",
+    "84/27/35": "4fb4d9a4c1883a455533ef1c25b37c0bbb4bc19ddca1faa6bd729da368c629a4",
+    "84/27/36": "830a309ee685eb1d3ecb51fefd448ee7f0cf1c9b1e4f5db8a601e0e90d18d21b",
+    "84/30/41": "e9dc7dedc9c3d23b7d82d4fcb4872e8d1be5c6b92efc54031d1817c73d90d28e",
+    "84/30/42": "9236190317dfcde80b632c8e3a43f5930d7893932e0bf62500645b6de6214f38",
+    "84/31/41": "0d0f129552ec6d266eecb1f9245d052870a2b03bc956f031247ed75829344f0e",
+    "84/31/42": "cbd0e67d2abe31b69e58af964d22593c9ddfc6bfacb8bf0ab99bd4ff972340ee",
+    "85/26/35": "a90dc920756d2fdd91ac4ece3bae644083889f6038f433e62c8da86c1abbfa77",
+    "85/26/36": "6957363c6880db19c1cdd12c3b1e433b6450a3638679869177a91f210b385bf7",
+    "85/27/35": "3315d8b11d023090212309178d70f22f8bfd2ba35abbb39be3096423ee596186",
+    "85/27/36": "b22aa1693f89b08d2161b16eff0716ee341bb2bdea857e83f5654e9de7218227",
+    "85/28/36": "2be5c3a3e831db9273a435547afbcfc269f929a8391baca125bb417210962de1",
+    "85/28/37": "afa38eee65fbf9f6cf91cf5af4545ab4e7e90977f9e7b8886eb9fa02bebedaad",
+    "85/29/36": "cb54de3bdf482bd0fbcc9bf647a47d1102a1012135bb93c3d6b1e9182fd0d8d0",
+    "85/29/37": "bce6c31a97c2e35393c98e5e8dbf760cffbeccb848c1134294a5a6f2b11351be",
+    "86/28/36": "9804b7c5717b815b40c06013826c33ef4418b4b2549b643e2b97aebf1a4c4c56",
+    "86/28/37": "798dee76a994bb7aab382c598231292190b20be0e76388cfa367c500d8db6f74",
+    "86/29/36": "90bfca6ccff5aaf3aa7187d0749adaad2e6043d0adeabb5902b5a4a104970f3f",
+    "86/29/37": "750ac8d40fc05547cd2d4f446620cc03ef29a6e180f5cfc1e0ee6152ccf02173",
+    "87/29/32": "ddc0cc006ff23f8acb01134a5e5a1076e598a2fc426ba057edb25011acb3fd2d",
+    "87/29/33": "8b0eb71a7bc4078d7a7ddbc96a4fbbfc760515080ecd9957122d14dc623de3a8",
+    "87/30/32": "debc73c7283a0b12f4bf79a4fded5561e959e885514664915a667354daec975d",
+    "87/30/33": "f2dc021618d54571cb8be705e4c7f501ec97b9c9c881b7fc42a44d01753caefd",
+    "88/24/30": "7b652943aec2db66e163133bf0bfc2ca9df9a201778d06861582eea3ec8b211d",
+    "88/24/31": "69b8e4a5ce01f518222f21a528fd5894634d223d442e42422e983c121eff879b",
+    "88/25/30": "5383fe0f36e15106d94bc01430374125bb9b02830548406af3fc875df794eecc",
+    "88/25/31": "cc9a1d3a1d7dc3b8b22676dc4f57387d5b760e0b7e1012d0603894b5b52ed2ff",
+    "88/27/30": "b496f027d040a4b29dffd72150dd940236d32208b5dddf7fe8a743072868c8fb",
+    "88/27/31": "993cc3377afe2eb4fb3bd01e44fd54db86b6289daf928ce38cc0b1980d8e492b",
+    "88/27/41": "1d656db8d3bf8b0e594362505f2a5c4fb56593fdc949bec79707ee9f007ed22d",
+    "88/27/42": "8608b874f47abb3a5fb43bd61d085ff339f6e72ff84defe2c2fd0e489172679f",
+    "88/28/30": "ea6c9bc229d20f9cf6afa58f333acec4187c681ca83dd3b390d3588a1de50200",
+    "88/28/31": "884a5711f75029089cc99173958a2bda0ad111a5ad0719ce914cd39ca0ac7c8a",
+    "88/28/41": "abf5be26904f2fac869469c598211c7f7b420f4e628bc1c65dd2ff01acc9b389",
+    "88/28/42": "8772419ce1c093e06d9f860ceb285c5d0b04db5f6ee2d8126494677bd58a0953",
+    "88/29/32": "605b5eeb89f46d849f88dcd79d039c0e439adcd077b01b06cdd2eb1f3de4606c",
+    "88/29/33": "defe502017d7c55a7e319337179dd042fa32375d6393b24e32d08ee0e68d6118",
+    "88/30/32": "bdfa2ccfe60a86b658625e74f96d7b2fdd6d01bb86f19f2b13185642ac096b57",
+    "88/30/33": "f245c0d31424928e1908e3875000b3412a46ce480c90775670cb017c56def1cc",
+    "89/24/30": "c30b2b01fb3e1a48c061d7d4665d8c7093e92425e90350d98dcaa353c147f4a2",
+    "89/24/31": "5a2c3c47ce1e7c0a464b9b04353469966e5fa6d688b5fd0bd86c8c312a72f0f0",
+    "89/24/32": "6719d8a1cdfc1df7aba5642aa91a3f51f990366aaeefe1a38e6b3569490c79ae",
+    "89/25/30": "3a98a5afc0684a62dd321ce896d43244ec2445499ffebf2a221f35945e24d521",
+    "89/25/31": "8ae026904090dab0b246d26d2293bfcd28c113dfcf7393c38833b277aa0db04c",
+    "89/25/32": "4142cf4e46a01342d34bafc36be3bd66195b9fea62f047555be44a73c20e7e20",
+    "89/25/35": "a5f05cc68dfe04f967bb48d93c8b2b54642d27b41c0c7e9f2b07eae17985f163",
+    "89/25/36": "16c3f53f93df337448e64f5a0193d2518cab0e4d0a090e9bec8bfc752829c989",
+    "89/26/35": "817a98194aacba3bb462fdbc6757049bbfd33620a50e7046f36b85a36d5bc077",
+    "89/26/36": "e0ed85f7e7af855394cc4bbd049319441e377e639560c14b2665dc4df2db7951",
+    "89/27/30": "7421013011960991b2d4aff2c0cd79112627b9d323356e73ba632454c92ba65c",
+    "89/27/31": "963d1bbcddad798eb37f8e2e0659d8f77eb742f4ad68871f9e45545a1f7e5ec4",
+    "89/27/40": "e429a85f19ef216fbf436058d26fdc027bfae2f65cb8250ba2bf9df2358c19c5",
+    "89/27/41": "55391e5a3f5b3eec5ca44767f80632b0839e0034dafeb21ca664799a5ce79bc0",
+    "89/27/42": "d3b1b7c69552ce1684ac58ab64d5aab9062b96ff81a2a4650ae64390cb130359",
+    "89/28/30": "a36978ca69e74824d21e902af7c533d09e5d99d328b4d0f1230915e4b2062480",
+    "89/28/31": "0f583298cd803a0f06afd4985b3e175d124f3c26e90c54902c2294e45c95f847",
+    "89/28/40": "12f106b795954dfe995eda3dac69f7d9f6afcd5dbea38af8dbc3e95f6222362f",
+    "89/28/41": "680f0bd12ef9c298a1731de7872b515e0f629418f81cd40fef3c8006432066a1",
+    "89/28/42": "d80d6dd8fb9a852123d0a325826a833b1d478f25c2bf153dcde487c275451f74",
+    "89/29/31": "53e0ca97630b8e4c27ec2954f78317a42f377906d3dd05dcce5ec88687841ce6",
+    "89/29/32": "24de49bf011ba28b51bfe10f8d16ad5e8ed3a55d107f0b9a1e09d39ebc781131",
+    "89/30/31": "ad3e8a43c9bb656da007b7f75ff37f6e75d3bad7d4acfbbc33d7c7d392caac81",
+    "89/30/32": "1b7fe1f2655419f84f05c4b0e235da0a16dfac22732dc19e42ad9d74d5039385",
+    "90/24/31": "4b3e8ed15781c7a4eb5a43b448067038c06aeb66d588d111f2d1b89f0f6c1ef3",
+    "90/24/32": "41278aa9d966205962bc45c8012e917b7a5dfeb59b11fa89273c02aa2497125c",
+    "90/25/31": "09b383c802341da7818d57fbd1c4df4697ae741524ff8e3abf3d071daf26c4c8",
+    "90/25/32": "ba653d90173ac806faedddf118660519e22acd5477448d7cf9cd202980b8eec0",
+    "90/25/35": "7d6aa176539df957a566a25bde8b281257b3ea275af48fdd164b76dd730740c7",
+    "90/25/36": "bfd85235674b03c862fe8fbdac1a4909943f0852312ddcfc48f7a3692d8bce18",
+    "90/26/35": "14205b01cf0692db089f7d9cce2b93fe3c163509c6711ef792883c99f876b037",
+    "90/26/36": "eb09be50692acf5ff6768d823ae157944a08772e9a242574f5090830cca9f15e",
+    "90/27/29": "4dd7e0030194909ac59fb9868c837591a76ad30aa9803ec0ef01fd112f2a0865",
+    "90/27/30": "ba788c51d3154d993287d87a71b65248782b32313207d30ec6034a11f804e820",
+    "90/27/40": "e57c2881648740e626f0d9e7b2a5a5238c988b68d3bfafc37edadcd73650a3a9",
+    "90/27/41": "e56dc3ebab7556b4e2315431c5d67b0ff0f624630435d1a09775099ffe9859b2",
+    "90/28/29": "4e1330e87fb906e5feb18211b75ed2dc273356179de9df74189cc046a0d45a17",
+    "90/28/30": "b313ff65632f47815be1eacebd6f5ee256e3b5739f94f0a3d0cd8f931c865b22",
+    "90/28/40": "804a045cb04f23fd26634656d28fcfe17f26dca2f5cd4fe6eb41b145fe940ebe",
+    "90/28/41": "9b506b7c2678063cbf00f02c7d8a803a26888250a36e7ccf14076509ef5ab779",
+    "91/24/31": "0bb9047b054eb00aacdcb5fe1143319a52be0d3936948f593b519384803987ae",
+    "91/24/32": "0f13ce6ce0791af6ffd8a2e64362baa3f204a97873415a0d6403cfb43b37047f",
+    "91/25/31": "63308c6abde84418261f8787773373f50f6c02fa268b62faa8239e77db53be45",
+    "91/25/32": "69bd0a884b13044b1b18d262d75a19a773969127935afb1fd764a15e26916648",
+    "91/27/29": "78c8a1fe889f43eb16e433187c6ca28f85de99154c245ba31f293901871c8f9f",
+    "91/27/30": "9aac7dc09b0e57baf4f1b144fc1f3ad084c2eb11060372bae85d874e0ada8e76",
+    "91/28/29": "b90728d29db679603d9309dd7d632ea677c7977a370082640c12e06363e02356",
+    "91/28/30": "c72428cc5dd2df6a8cf3f9a927cb40c76502492577fb771e0c3c500472b54656",
+    "93/31/30": "80db5224f85f4dd516468dd71fa9bc9b9c8d98f0feeeb39eeaf58235c645be4f",
+    "93/31/31": "0bef1e6d54ca86f0b3df937b63f2c6a676fd92efcc8e36ce3aa7db1202849080",
+    "93/32/30": "bf00f31d968b42d5107cb5a41ba79b9cf50c5f3f3d05053f07d685bee352c228",
+    "93/32/31": "cf7da224207f3aabe071dc465aab3f855fc7b58f986f497c0d0c88d76e24c76a",
+    "93/35/35": "d8b1fff8cbe7e6f6f8576115030f16ee7b1545ac86a702d121e1239ffc296f17",
+    "93/36/35": "36448cd63a2c31661f0c7b171d6590caa3717549bdc5baf6c096c35e89318f48",
+    "94/27/31": "3225403e18292c67299aed75ae757762e9a57591e76d597a8b8df609be0b67fa",
+    "94/28/31": "28abe58bf0ebdbd99c0e4309744ce366b9d05c376c38fe7235c96e845edb5700",
+    "94/31/30": "80bf860a620cba01dc2f677f1a1e802876cd6c99ca528f219e7c3427a963a4f9",
+    "94/31/31": "986cc3314c1cd3cd21b96cdfcbaca94ca6e564934730ea7da4cbf764bff6b9d7",
+    "94/32/30": "7417780be8fc69b3e9db2c80d8b0230c0ce17d93ccfad3c62e8b877d9cb4d921",
+    "94/32/31": "78adfc9f21e8692299ccb703cf07ec1a132866ba32e1047aa9e62e7e104ce6e0",
+    "94/35/35": "a43fc0945668a1a778e00a9dc60a37df34691aac6647decf9583ef176d534f65",
+    "94/36/35": "3214a1640d7e726828c715278b5845ac4df8d4d9ca5f13c5eb7eaeffcbf64f7f",
+    "95/27/31": "60dd4bfc9c91bc5cc398b0fff7250e374d17d833204f92c38867c5cedcb9866b",
+    "95/28/31": "971dcdd8ac5e2e65c7c12bdfff3b1270b9f04784e3a8ca498ef88276ee85bfbc",
+    "95/31/27": "0bc5536735d31614a27247a31f732c3f7348318564f2ac569c198977b4be1086",
+    "95/31/28": "4a4c60994a5078c86ea033ebe4f2066229719a5f1911d66a9d0fc648fb0574e1",
+    "95/32/27": "ddd39de4cf955d26bae4cfe0600ec3e834266ac700afb3fff17d7b07d7628caa",
+    "95/32/28": "a7213a4698f9bb1c4415edfcfe3425aae4df86d8db3b847fe3bab39d886a678b",
+    "96/31/27": "1428c2d1a16ad8180caad8701e5d324a896a365ab52b603698632581ad5a7fc3",
+    "96/31/28": "b67faa66695791c1118b8c2d6e60e80bbb61ced648babdf27d018dd3179c5ec9",
+    "96/32/27": "236fd2fc66bb56a805994b8938e60a95ebf00db91a815efefff97e93e73c6b4d",
+    "96/32/28": "ccac3c687c0d861099e8d77dcd4ae779f623f10d781b9415dfb940c75a7a6d53",
+    "98/28/32": "fc5b490ec96219365055b3b35f8a3a07b62894af5b94c8961d82371522a4ae3f",
+    "98/29/32": "ec762a3012569e869ebbcbc342821d8d3583df208f6db761c64caa38fcc9ee1f",
+    "98/32/38": "fbe314495c2f5d4076ca0623f929b2def4237290790da47e4bb34e9348d111e1",
+    "98/32/39": "2c8b5c781ecf841d62e8c3214a8989a2ee50f75a6ace63213938aebbd5580e8c",
+    "98/33/38": "72f93df4acdee49416f553cb7ce53ca34921e0226ce48209b52afa6578c14b49",
+    "98/33/39": "21ada27f89d120d77fb27c0eab6f01da3db33ab1372017e3b9d3320cc1e51041",
+    "99/25/31": "f81fe0a37c635a437110a167483135e5640abc6addb2bb8ed67acb93c11e4884",
+    "99/25/32": "13f3df0783ca8f5db6178c4137e33b85591a5aa87794e4949eae51750ab7bcab",
+    "99/28/32": "2295a45e1d105f9baa4df1786452143b45ab73a708b7e5e0afd8ddd47cbf7570",
+    "99/29/32": "74a4657f9fad0466c4c658e3fa33b0240385716ab33410bcb086cab1f8b6884f",
+    "99/32/38": "95ef715fe72588be911490bfec5d0095adcd786591e0eb32df999a0382851fc3",
+    "99/32/39": "5e1ade264db9a65fc8a201355b0d58e139a2bd1624a8d195581fbd963e7a712d",
+    "99/33/38": "3141a2e1cb8b80f542c17ba70a2dc3a7693efc8231350b46ee4ee8eb355c9240",
+    "99/33/39": "913a74799417ec8f310812686e959f4eafb1b173aaeb22e81c173a695dbff6a2"
+  }
+}
